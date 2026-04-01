@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Zomato.Api/Zomato.Api.csproj" />
+  <Project Path="Zomato.Application/Zomato.Application.csproj" />
+  <Project Path="Zomato.Domain/Zomato.Domain.csproj" />
+  <Project Path="Zomato.Infrastructure/Zomato.Infrastructure.csproj" />
+</Solution>
